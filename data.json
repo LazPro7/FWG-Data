@@ -507,7 +507,7 @@
           }
         ],
         "notes" : [
-          "The tournament has 64 matches in eight cities. Three places are decided by the play-off tournament, which has two phases (November–December 2026 and February 2027). Papua New Guinea have already secured a play-off place. In the Concacaf W Championship quarter-finals on 27 November 2026, the United States beat El Salvador 8–0 and Jamaica beat Costa Rica 3–0 to qualify. The results of Canada v Panama and Mexico v Haiti (28 November) are to be confirmed. The qualified list may have changed since this was compiled."
+          "The tournament has 64 matches in eight cities. Three places are decided by the play-off tournament, which has two phases (November–December 2026 and February 2027). Papua New Guinea have already secured a play-off place. In the Concacaf W Championship quarter-finals, the United States beat El Salvador 8–0 and Jamaica beat Costa Rica 3–0 on 27 November 2026, and Canada beat Panama 4–0 and Mexico beat Haiti 4–2 on 28 November, so all four winners qualified. Panama, Haiti, Costa Rica and El Salvador play a Concacaf play-in for two places in the inter-confederation play-off. The qualified list may have changed since this was compiled."
         ],
         "qualified" : [
           "Algeria",
@@ -515,6 +515,7 @@
           "Australia",
           "Brazil (host)",
           "Cameroon",
+          "Canada",
           "China PR",
           "Colombia",
           "Denmark",
@@ -525,13 +526,14 @@
           "North Korea",
           "South Korea",
           "Malawi",
+          "Mexico",
           "Morocco",
           "New Zealand",
           "Philippines",
           "Spain",
           "United States"
         ],
-        "qualifiedCount" : 20,
+        "qualifiedCount" : 22,
         "status" : "Qualifying is under way and runs until 27 February 2027.",
         "teams" : 32,
         "title" : "Football Women's World Game 2027",
@@ -2431,7 +2433,7 @@
       "stadiums" : 1
     }
   ],
-  "lastUpdated" : "29 November 2026",
+  "lastUpdated" : "30 November 2026",
   "mens" : {
     "bannerDates" : "8 Jun – 21 Jul 2030",
     "bannerTitle" : "World Game 2030",
