@@ -507,7 +507,7 @@
           }
         ],
         "notes" : [
-          "The tournament has 64 matches in eight cities. Three places are decided by the play-off tournament, which has two phases (November–December 2026 and February 2027). Papua New Guinea have already secured a play-off place. In the Concacaf W Championship quarter-finals, the United States beat El Salvador 8–0 and Jamaica beat Costa Rica 3–0 on 27 November 2026, and Canada beat Panama 4–0 and Mexico beat Haiti 4–2 on 28 November, so all four winners qualified. Panama, Haiti, Costa Rica and El Salvador play a Concacaf play-in for two places in the inter-confederation play-off. In the first round of the play-off tournament in Rabat on 28 November 2026, Uzbekistan beat Papua New Guinea 3–0, South Africa beat Chinese Taipei 1–0 and Ghana beat Ecuador 2–1. The top two of the six teams advance to the final phase. The qualified list may have changed since this was compiled."
+          "The tournament has 64 matches in eight cities. Three places are decided by the play-off tournament, which has two phases (November–December 2026 and February 2027). Papua New Guinea have already secured a play-off place. In the Concacaf W Championship quarter-finals, the United States beat El Salvador 8–0 and Jamaica beat Costa Rica 3–0 on 27 November 2026, and Canada beat Panama 4–0 and Mexico beat Haiti 4–2 on 28 November, so all four winners qualified. Panama, Haiti, Costa Rica and El Salvador play a Concacaf play-in for two places in the inter-confederation play-off. In the first round of the play-off tournament in Rabat on 28 November 2026, Uzbekistan beat Papua New Guinea 3–0, South Africa beat Chinese Taipei 1–0 and Ghana beat Ecuador 2–1. On 1 December 2026, Chinese Taipei beat Papua New Guinea 5–1, Ghana beat Uzbekistan 3–0 and South Africa beat Ecuador 1–0, so Ghana and South Africa have six points each and Ecuador and Papua New Guinea are out. The last matchday is on 5 December 2026 (Papua New Guinea v Ghana, Chinese Taipei v Ecuador, South Africa v Uzbekistan). The top two of the six teams advance to the final phase in February 2027. The qualified list may have changed since this was compiled."
         ],
         "qualified" : [
           "Algeria",
@@ -1697,7 +1697,7 @@
           "Serbia"
         ],
         "qualifiedCount" : 48,
-        "status" : "The tournament started on 19 November 2026 at Aspire Zone in Al Rayyan. The group stage is complete, and the Round of 32 was played on 30 November and 1 December 2026. Confirmed Round of 32 results: Brazil beat Mozambique 5–0, Spain beat Uzbekistan 4–1, Italy beat Tajikistan 3–0, Belgium beat Saudi Arabia 2–0 and, on 1 December, Senegal beat Australia 2–0. Croatia, Japan and Mali also reached the Round of 16. The other Round of 32 results and the Round of 16 schedule are to be confirmed. Ties level after 90 minutes go straight to penalties. Round of 32 ties include Spain v Uzbekistan, Croatia v Uruguay, Mexico v Argentina, Egypt v Colombia and Brazil v Mozambique. The top two in each group and the eight best third-placed teams advanced. All 48 teams were confirmed and the draw was held in Zurich on 21 May 2026.",
+        "status" : "The tournament started on 19 November 2026 at Aspire Zone in Al Rayyan. The group stage and the Round of 32 (30 November and 1 December 2026) are complete. Confirmed Round of 32 results: Brazil beat Mozambique 5–0, Spain beat Uzbekistan 4–1, Italy beat Tajikistan 3–0, Belgium beat Saudi Arabia 2–0 and Argentina beat Mexico 4–1 on 30 November; on 1 December Senegal beat Australia 2–0, Japan beat South Korea 3–0, Mali beat the Dominican Republic 4–1, Colombia beat Egypt 2–1, France beat Uganda 1–0 and Venezuela beat Algeria 2–0. Morocco, Serbia, Greece, Croatia and the Republic of Ireland also reached the Round of 16; their Round of 32 scores are to be confirmed. Round of 16 on 3–4 December 2026: Brazil v Morocco, Italy v Belgium, Croatia v Argentina and Spain v Republic of Ireland (3 December); Mali v Venezuela and Greece v Senegal (4 December); Colombia v Japan and France v Serbia (dates to be confirmed). Ties level after 90 minutes go straight to penalties. The top two in each group and the eight best third-placed teams advanced from the group stage. The draw was held in Zurich on 21 May 2026.",
         "teams" : 48,
         "title" : "Football U-17 World Game 2026",
         "venues" : [
@@ -2433,7 +2433,7 @@
       "stadiums" : 1
     }
   ],
-  "lastUpdated" : "2 December 2026",
+  "lastUpdated" : "3 December 2026",
   "mens" : {
     "bannerDates" : "8 Jun – 21 Jul 2030",
     "bannerTitle" : "World Game 2030",
