@@ -464,7 +464,110 @@
         }
       ],
       "groups" : [
-
+        {
+          "date" : "From 24 Jun 2027",
+          "detail" : [
+            "Drawn on 11 December 2026 in Rio de Janeiro. Match dates and stadiums haven't been published yet."
+          ],
+          "resultLabel" : "FT",
+          "special" : false,
+          "stage" : "Group stage",
+          "status" : "upcoming",
+          "title" : "Group A: Brazil, New Zealand, North Korea, Austria/El Salvador play-off winner",
+          "tournament" : "Football Women's World Game 2027",
+          "venue" : "Brazil (stadiums to be confirmed)"
+        },
+        {
+          "date" : "From 24 Jun 2027",
+          "detail" : [
+            "Drawn on 11 December 2026 in Rio de Janeiro. Match dates and stadiums haven't been published yet."
+          ],
+          "resultLabel" : "FT",
+          "special" : false,
+          "stage" : "Group stage",
+          "status" : "upcoming",
+          "title" : "Group B: England, Morocco, Colombia, Denmark",
+          "tournament" : "Football Women's World Game 2027",
+          "venue" : "Brazil (stadiums to be confirmed)"
+        },
+        {
+          "date" : "From 24 Jun 2027",
+          "detail" : [
+            "Drawn on 11 December 2026 in Rio de Janeiro. Match dates and stadiums haven't been published yet."
+          ],
+          "resultLabel" : "FT",
+          "special" : false,
+          "stage" : "Group stage",
+          "status" : "upcoming",
+          "title" : "Group C: Spain, Australia, Malawi, Argentina",
+          "tournament" : "Football Women's World Game 2027",
+          "venue" : "Brazil (stadiums to be confirmed)"
+        },
+        {
+          "date" : "From 24 Jun 2027",
+          "detail" : [
+            "Drawn on 11 December 2026 in Rio de Janeiro. Match dates and stadiums haven't been published yet."
+          ],
+          "resultLabel" : "FT",
+          "special" : false,
+          "stage" : "Group stage",
+          "status" : "upcoming",
+          "title" : "Group D: Canada, China PR, Italy, Venezuela/South Africa play-off winner",
+          "tournament" : "Football Women's World Game 2027",
+          "venue" : "Brazil (stadiums to be confirmed)"
+        },
+        {
+          "date" : "From 24 Jun 2027",
+          "detail" : [
+            "Drawn on 11 December 2026 in Rio de Janeiro. Match dates and stadiums haven't been published yet."
+          ],
+          "resultLabel" : "FT",
+          "special" : false,
+          "stage" : "Group stage",
+          "status" : "upcoming",
+          "title" : "Group E: Germany, Haiti/Ghana play-off winner, South Korea, Norway",
+          "tournament" : "Football Women's World Game 2027",
+          "venue" : "Brazil (stadiums to be confirmed)"
+        },
+        {
+          "date" : "From 24 Jun 2027",
+          "detail" : [
+            "Drawn on 11 December 2026 in Rio de Janeiro. Match dates and stadiums haven't been published yet."
+          ],
+          "resultLabel" : "FT",
+          "special" : false,
+          "stage" : "Group stage",
+          "status" : "upcoming",
+          "title" : "Group F: France, Iceland, Cameroon, Jamaica",
+          "tournament" : "Football Women's World Game 2027",
+          "venue" : "Brazil (stadiums to be confirmed)"
+        },
+        {
+          "date" : "From 24 Jun 2027",
+          "detail" : [
+            "Drawn on 11 December 2026 in Rio de Janeiro. Match dates and stadiums haven't been published yet."
+          ],
+          "resultLabel" : "FT",
+          "special" : false,
+          "stage" : "Group stage",
+          "status" : "upcoming",
+          "title" : "Group G: Japan, Mexico, Netherlands, Algeria",
+          "tournament" : "Football Women's World Game 2027",
+          "venue" : "Brazil (stadiums to be confirmed)"
+        },
+        {
+          "date" : "From 24 Jun 2027",
+          "detail" : [
+            "Drawn on 11 December 2026 in Rio de Janeiro. Match dates and stadiums haven't been published yet."
+          ],
+          "resultLabel" : "FT",
+          "special" : false,
+          "stage" : "Group stage",
+          "status" : "upcoming",
+          "title" : "Group H: United States, Philippines, Republic of Ireland, Sweden",
+          "tournament" : "Football Women's World Game 2027",
+          "venue" : "Brazil (stadiums to be confirmed)"
+        }
       ],
       "id" : "women",
       "latestHeadline" : "Spain are the reigning champions after winning in 2023.",
@@ -491,7 +594,7 @@
           },
           {
             "label" : "11 Dec 2026",
-            "value" : "Final draw held at the Museum of Modern Art in Rio de Janeiro. Hosts Brazil were placed in Group A; the full groups are to be confirmed here"
+            "value" : "Final draw held at the Museum of Modern Art in Rio de Janeiro. Hosts Brazil are in Group A with New Zealand, North Korea and the Austria v El Salvador play-off winner"
           },
           {
             "label" : "27 Feb 2027",
@@ -507,7 +610,7 @@
           }
         ],
         "notes" : [
-          "The tournament has 64 matches in eight cities. Three places are decided by the play-off tournament, which has two phases (November–December 2026 and February 2027). Papua New Guinea have already secured a play-off place. In the Concacaf W Championship quarter-finals, the United States beat El Salvador 8–0 and Jamaica beat Costa Rica 3–0 on 27 November 2026, and Canada beat Panama 4–0 and Mexico beat Haiti 4–2 on 28 November, so all four winners qualified. In the Concacaf play-in, El Salvador beat Costa Rica 3–1 on penalties after a 1–1 draw on 2 December 2026, and Haiti beat Panama 6–0 the same day, with a hat trick from Brittany Raphino, so El Salvador and Haiti take Concacaf's two places in the inter-confederation play-off. In the first round of the play-off tournament in Rabat on 28 November 2026, Uzbekistan beat Papua New Guinea 3–0, South Africa beat Chinese Taipei 1–0 and Ghana beat Ecuador 2–1. On 1 December 2026, Chinese Taipei beat Papua New Guinea 5–1, Ghana beat Uzbekistan 3–0 and South Africa beat Ecuador 1–0, so Ghana and South Africa have six points each and Ecuador and Papua New Guinea are out. On the last matchday on 5 December 2026, Ghana beat Papua New Guinea 7–0 and South Africa beat Uzbekistan 3–0, so Ghana (first) and South Africa (second) finished unbeaten on nine points and advance to the final phase in February 2027. Ecuador beat Chinese Taipei 2–1 in the other match. The final phase has six teams (Ghana, South Africa, El Salvador, Haiti, Venezuela and Austria) in three knockout ties; the three winners qualify. In the first legs of European play-off round 2 on 1 December 2026, England won 4–0 away to Ukraine, the Netherlands won 4–1 in Slovenia, Sweden won 2–0 in Scotland, Norway won 2–1 in Wales, Italy won 1–0 in Finland and the Republic of Ireland won 1–0 in Poland. Iceland won 2–1 in Portugal and Austria won 1–0 in Switzerland. In the second legs on 5 December 2026, Iceland beat Portugal 3–1 (5–2 on aggregate) to qualify for the first time, and Sweden qualified 2–1 on aggregate despite losing 1–0 at home to Scotland. In the other second legs, England beat Ukraine 3–0 (7–0 on aggregate), the Netherlands beat Slovenia 3–0 (7–1), Norway beat Wales 7–0 (9–1), Italy beat Finland 2–0 (3–0) and the Republic of Ireland beat Poland 2–0 (3–0), so all five qualified. Austria drew 1–1 at home with Switzerland (2–1 on aggregate); as the lowest-ranked round 2 winner, Austria go to the inter-confederation play-off instead of qualifying directly. The final-phase draw on 10 December 2026 paired Austria with El Salvador, Venezuela with South Africa and Haiti with Ghana. The three single-match ties are played at one central venue, to be confirmed, between 23 February and 6 March 2027, and the three winners go into Pot 4 of the final draw as placeholders. The final draw was held on 11 December 2026 in Rio de Janeiro, with Brazil placed in Group A as hosts. The full group line-ups haven't been confirmed here yet and will be added once verified."
+          "The tournament has 64 matches in eight cities. Three places are decided by the play-off tournament, which has two phases (November–December 2026 and February 2027). Papua New Guinea have already secured a play-off place. In the Concacaf W Championship quarter-finals, the United States beat El Salvador 8–0 and Jamaica beat Costa Rica 3–0 on 27 November 2026, and Canada beat Panama 4–0 and Mexico beat Haiti 4–2 on 28 November, so all four winners qualified. In the Concacaf play-in, El Salvador beat Costa Rica 3–1 on penalties after a 1–1 draw on 2 December 2026, and Haiti beat Panama 6–0 the same day, with a hat trick from Brittany Raphino, so El Salvador and Haiti take Concacaf's two places in the inter-confederation play-off. In the first round of the play-off tournament in Rabat on 28 November 2026, Uzbekistan beat Papua New Guinea 3–0, South Africa beat Chinese Taipei 1–0 and Ghana beat Ecuador 2–1. On 1 December 2026, Chinese Taipei beat Papua New Guinea 5–1, Ghana beat Uzbekistan 3–0 and South Africa beat Ecuador 1–0, so Ghana and South Africa have six points each and Ecuador and Papua New Guinea are out. On the last matchday on 5 December 2026, Ghana beat Papua New Guinea 7–0 and South Africa beat Uzbekistan 3–0, so Ghana (first) and South Africa (second) finished unbeaten on nine points and advance to the final phase in February 2027. Ecuador beat Chinese Taipei 2–1 in the other match. The final phase has six teams (Ghana, South Africa, El Salvador, Haiti, Venezuela and Austria) in three knockout ties; the three winners qualify. In the first legs of European play-off round 2 on 1 December 2026, England won 4–0 away to Ukraine, the Netherlands won 4–1 in Slovenia, Sweden won 2–0 in Scotland, Norway won 2–1 in Wales, Italy won 1–0 in Finland and the Republic of Ireland won 1–0 in Poland. Iceland won 2–1 in Portugal and Austria won 1–0 in Switzerland. In the second legs on 5 December 2026, Iceland beat Portugal 3–1 (5–2 on aggregate) to qualify for the first time, and Sweden qualified 2–1 on aggregate despite losing 1–0 at home to Scotland. In the other second legs, England beat Ukraine 3–0 (7–0 on aggregate), the Netherlands beat Slovenia 3–0 (7–1), Norway beat Wales 7–0 (9–1), Italy beat Finland 2–0 (3–0) and the Republic of Ireland beat Poland 2–0 (3–0), so all five qualified. Austria drew 1–1 at home with Switzerland (2–1 on aggregate); as the lowest-ranked round 2 winner, Austria go to the inter-confederation play-off instead of qualifying directly. The final-phase draw on 10 December 2026 paired Austria with El Salvador, Venezuela with South Africa and Haiti with Ghana. The three single-match ties are played at one central venue, to be confirmed, between 23 February and 6 March 2027, and the three winners go into Pot 4 of the final draw as placeholders. The final draw was held on 11 December 2026 in Rio de Janeiro, with Brazil placed in Group A as hosts. The groups are listed in the Groups section. The match schedule, including stadium assignments and kick-off times, hasn't been published yet."
         ],
         "qualified" : [
           "Algeria",
@@ -2444,7 +2547,7 @@
       "stadiums" : 1
     }
   ],
-  "lastUpdated" : "12 December 2026",
+  "lastUpdated" : "13 December 2026",
   "mens" : {
     "bannerDates" : "8 Jun – 21 Jul 2030",
     "bannerTitle" : "World Game 2030",
