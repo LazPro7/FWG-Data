@@ -1577,270 +1577,85 @@
           "teams" : 48,
           "third" : "Italy",
           "year" : 2025
+        },
+        {
+          "champion" : "Italy",
+          "fourth" : "France",
+          "host" : "Qatar",
+          "runnerUp" : "Spain",
+          "summary" : [
+            "Italy beat Spain 3–1 in the final at Ahmad bin Ali Stadium on 13 December 2026 to win their first U-17 World Game. Jacopo Landi, Diego Perillo and Tommaso Casagrande (88th minute) scored for Italy, and Ebrima Tunkara scored a penalty for Spain.",
+            "Senegal took third place, beating France 1–0, their best finish at the tournament."
+          ],
+          "teams" : 48,
+          "third" : "Senegal",
+          "year" : 2026
         }
       ],
       "groups" : [
-        {
-          "date" : "From 19 Nov 2026",
-          "detail" : [
-            "The group stage is played on eight pitches at Aspire Zone in Al Rayyan. Match dates within the group stage aren't listed here."
-          ],
-          "resultLabel" : "FT",
-          "special" : false,
-          "stage" : "Group stage",
-          "status" : "upcoming",
-          "title" : "Group A: Qatar, Panama, Egypt, Greece",
-          "tournament" : "Football U-17 World Game 2026",
-          "venue" : "Aspire Zone, Al Rayyan"
-        },
-        {
-          "date" : "From 19 Nov 2026",
-          "detail" : [
-            "The group stage is played on eight pitches at Aspire Zone in Al Rayyan. Match dates within the group stage aren't listed here."
-          ],
-          "resultLabel" : "FT",
-          "special" : false,
-          "stage" : "Group stage",
-          "status" : "upcoming",
-          "title" : "Group B: South Korea, Uganda, New Caledonia, Ecuador",
-          "tournament" : "Football U-17 World Game 2026",
-          "venue" : "Aspire Zone, Al Rayyan"
-        },
-        {
-          "date" : "From 19 Nov 2026",
-          "detail" : [
-            "The group stage is played on eight pitches at Aspire Zone in Al Rayyan. Match dates within the group stage aren't listed here."
-          ],
-          "resultLabel" : "FT",
-          "special" : false,
-          "stage" : "Group stage",
-          "status" : "upcoming",
-          "title" : "Group C: Argentina, Australia, Mozambique, Denmark",
-          "tournament" : "Football U-17 World Game 2026",
-          "venue" : "Aspire Zone, Al Rayyan"
-        },
-        {
-          "date" : "From 19 Nov 2026",
-          "detail" : [
-            "The group stage is played on eight pitches at Aspire Zone in Al Rayyan. Match dates within the group stage aren't listed here."
-          ],
-          "resultLabel" : "FT",
-          "special" : false,
-          "stage" : "Group stage",
-          "status" : "upcoming",
-          "title" : "Group D: France, Haiti, Saudi Arabia, Uruguay",
-          "tournament" : "Football U-17 World Game 2026",
-          "venue" : "Aspire Zone, Al Rayyan"
-        },
-        {
-          "date" : "From 19 Nov 2026",
-          "detail" : [
-            "The group stage is played on eight pitches at Aspire Zone in Al Rayyan. Match dates within the group stage aren't listed here."
-          ],
-          "resultLabel" : "FT",
-          "special" : false,
-          "stage" : "Group stage",
-          "status" : "upcoming",
-          "title" : "Group E: Italy, Jamaica, Ivory Coast, Uzbekistan",
-          "tournament" : "Football U-17 World Game 2026",
-          "venue" : "Aspire Zone, Al Rayyan"
-        },
-        {
-          "date" : "From 19 Nov 2026",
-          "detail" : [
-            "The group stage is played on eight pitches at Aspire Zone in Al Rayyan. Match dates within the group stage aren't listed here."
-          ],
-          "resultLabel" : "FT",
-          "special" : false,
-          "stage" : "Group stage",
-          "status" : "upcoming",
-          "title" : "Group F: Senegal, Croatia, Cuba, Tajikistan",
-          "tournament" : "Football U-17 World Game 2026",
-          "venue" : "Aspire Zone, Al Rayyan"
-        },
-        {
-          "date" : "From 19 Nov 2026",
-          "detail" : [
-            "The group stage is played on eight pitches at Aspire Zone in Al Rayyan. Match dates within the group stage aren't listed here."
-          ],
-          "resultLabel" : "FT",
-          "special" : false,
-          "stage" : "Group stage",
-          "status" : "upcoming",
-          "title" : "Group G: Mali, New Zealand, Belgium, Vietnam",
-          "tournament" : "Football U-17 World Game 2026",
-          "venue" : "Aspire Zone, Al Rayyan"
-        },
-        {
-          "date" : "From 19 Nov 2026",
-          "detail" : [
-            "The group stage is played on eight pitches at Aspire Zone in Al Rayyan. Match dates within the group stage aren't listed here."
-          ],
-          "resultLabel" : "FT",
-          "special" : false,
-          "stage" : "Group stage",
-          "status" : "upcoming",
-          "title" : "Group H: Spain, China PR, Fiji, Morocco",
-          "tournament" : "Football U-17 World Game 2026",
-          "venue" : "Aspire Zone, Al Rayyan"
-        },
-        {
-          "date" : "From 19 Nov 2026",
-          "detail" : [
-            "The group stage is played on eight pitches at Aspire Zone in Al Rayyan. Match dates within the group stage aren't listed here."
-          ],
-          "resultLabel" : "FT",
-          "special" : false,
-          "stage" : "Group stage",
-          "status" : "upcoming",
-          "title" : "Group I: Brazil, Republic of Ireland, Tanzania, Costa Rica",
-          "tournament" : "Football U-17 World Game 2026",
-          "venue" : "Aspire Zone, Al Rayyan"
-        },
-        {
-          "date" : "From 19 Nov 2026",
-          "detail" : [
-            "The group stage is played on eight pitches at Aspire Zone in Al Rayyan. Match dates within the group stage aren't listed here."
-          ],
-          "resultLabel" : "FT",
-          "special" : false,
-          "stage" : "Group stage",
-          "status" : "upcoming",
-          "title" : "Group J: United States, Montenegro, Chile, Algeria",
-          "tournament" : "Football U-17 World Game 2026",
-          "venue" : "Aspire Zone, Al Rayyan"
-        },
-        {
-          "date" : "From 19 Nov 2026",
-          "detail" : [
-            "The group stage is played on eight pitches at Aspire Zone in Al Rayyan. Match dates within the group stage aren't listed here."
-          ],
-          "resultLabel" : "FT",
-          "special" : false,
-          "stage" : "Group stage",
-          "status" : "upcoming",
-          "title" : "Group K: Mexico, Romania, Cameroon, Venezuela",
-          "tournament" : "Football U-17 World Game 2026",
-          "venue" : "Aspire Zone, Al Rayyan"
-        },
-        {
-          "date" : "From 19 Nov 2026",
-          "detail" : [
-            "The group stage is played on eight pitches at Aspire Zone in Al Rayyan. Match dates within the group stage aren't listed here."
-          ],
-          "resultLabel" : "FT",
-          "special" : false,
-          "stage" : "Group stage",
-          "status" : "upcoming",
-          "title" : "Group L: Japan, Colombia, Serbia, Honduras",
-          "tournament" : "Football U-17 World Game 2026",
-          "venue" : "Aspire Zone, Al Rayyan"
-        }
+
       ],
       "id" : "u17boys",
-      "latestHeadline" : "Portugal are the reigning champions after winning in 2025.",
+      "latestHeadline" : "Italy are the reigning champions after winning in 2026.",
       "name" : "Football U-17 World Game",
       "next" : {
-        "dates" : "19 Nov – 13 Dec 2026",
+        "dates" : "To be confirmed",
         "hosts" : "Qatar",
         "keyDates" : [
           {
-            "label" : "19 Nov 2026",
-            "value" : "Tournament starts"
-          },
-          {
-            "label" : "10 Dec 2026",
-            "value" : "Semi-finals: Spain beat Senegal 4–2 on penalties after a 0–0 draw, and Italy beat France 3–0"
-          },
-          {
-            "label" : "13 Dec 2026",
-            "value" : "Bronze final: Senegal beat France 1–0. Final: Spain v Italy, full-time result to be confirmed"
+            "label" : "2027",
+            "value" : "Next edition, dates to be confirmed"
           }
         ],
         "notes" : [
-          "This is the 21st edition. Group-stage matches include Spain v Morocco, Japan v Colombia, France v Uruguay and hosts Qatar v Egypt. Portugal are the defending champions."
+          "This will be the 22nd edition. Qatar hosts every edition from 2025 to 2029. Italy are the defending champions."
         ],
         "qualified" : [
-          "Qatar (host)",
-          "Saudi Arabia",
-          "Tajikistan",
-          "Australia",
-          "Uzbekistan",
-          "China PR",
-          "Japan",
-          "South Korea",
-          "Vietnam",
-          "Tanzania",
-          "Cameroon",
-          "Egypt",
-          "Ivory Coast",
-          "Morocco",
-          "Algeria",
-          "Mali",
-          "Senegal",
-          "Mozambique",
-          "Uganda",
-          "Costa Rica",
-          "Haiti",
-          "Panama",
-          "United States",
-          "Cuba",
-          "Honduras",
-          "Jamaica",
-          "Mexico",
-          "Brazil",
-          "Argentina",
-          "Colombia",
-          "Ecuador",
-          "Chile",
-          "Uruguay",
-          "Venezuela",
-          "New Caledonia",
-          "New Zealand",
-          "Fiji",
-          "Spain",
-          "Belgium",
-          "Montenegro",
-          "Croatia",
-          "Denmark",
-          "France",
-          "Greece",
-          "Italy",
-          "Republic of Ireland",
-          "Romania",
-          "Serbia"
+
         ],
-        "qualifiedCount" : 48,
-        "status" : "The tournament started on 19 November 2026 at Aspire Zone in Al Rayyan. The group stage, the Round of 32 (30 November and 1 December 2026), the Round of 16, the quarter-finals and the semi-finals are complete. Confirmed Round of 32 results: Brazil beat Mozambique 5–0, Spain beat Uzbekistan 4–1, Italy beat Tajikistan 3–0, Belgium beat Saudi Arabia 2–0 and Argentina beat Mexico 4–1 on 30 November; on 1 December Senegal beat Australia 2–0, Japan beat South Korea 3–0, Mali beat the Dominican Republic 4–1, Colombia beat Egypt 2–1, France beat Uganda 1–0 and Venezuela beat Algeria 2–0. Croatia beat Uruguay on penalties after a 2–2 draw, Morocco beat Chile 4–1 and the Republic of Ireland beat Ivory Coast 4–2 on penalties after a 0–0 draw. Serbia and Greece also reached the Round of 16; their Round of 32 scores are to be confirmed. Round of 16 results on 3 December 2026: Brazil beat Morocco 2–0, Italy beat Belgium 2–0, Argentina beat Croatia 4–2, with a hat trick from Salinas, and Spain beat the Republic of Ireland 1–0. On 4 December 2026 Mali beat Venezuela 2–0, Senegal beat Greece 1–0 and France beat Serbia 1–0 with a stoppage-time goal. Japan beat Colombia 2–1, also on 4 December. Quarter-finals on 7 December 2026: France beat Japan 1–0 with an 85th-minute goal from Noah Loufoundou, Italy beat Brazil 3–2 on penalties after a 0–0 draw, and ten-man Senegal beat Mali 6–5 on penalties after a 2–2 draw. Spain beat Argentina 4–3 on penalties after a 2–2 draw: Argentina led 2–0 through Juan Cruz Policella and Alan Alcaraz, and Spain levelled with late headers from Guillermo Trujillano (80th minute) and Holmes Zamorano (88th). Semi-finals on 10 December 2026: Spain beat ten-man Senegal 4–2 on penalties after a 0–0 draw (Senegal's Ibrahima Dione was sent off in the 72nd minute), and Italy beat France 3–0 with a goal from Federico Croci (24th minute) and two from Jacopo Landi (61st and 80th). In the bronze final at Aspire Zone on 13 December 2026, Senegal beat France 1–0 with a goal from Sega Mbodji early in the second half, their best finish at the tournament. The final between Spain and Italy was played the same day at Ahmad bin Ali Stadium; its full-time result hasn't been confirmed here yet. Ties level after 90 minutes go straight to penalties. The top two in each group and the eight best third-placed teams advanced from the group stage. The draw was held in Zurich on 21 May 2026.",
+        "qualifiedCount" : 0,
+        "status" : "Dates haven't been announced and qualifying hasn't been completed.",
         "teams" : 48,
-        "title" : "Football U-17 World Game 2026",
+        "title" : "Football U-17 World Game 2027",
         "venues" : [
           {
-            "label" : "Al Rayyan",
-            "value" : "Aspire Zone · eight pitches for the group stage"
-          },
-          {
-            "label" : "Doha",
-            "value" : "Ahmad Bin Ali Stadium · hosts the final"
+            "label" : "Qatar",
+            "value" : "Host country"
           }
         ]
       },
       "results" : [
         {
-          "away" : "Austria",
-          "awayScore" : 0,
-          "date" : "Nov 2025",
+          "away" : "Italy",
+          "awayScore" : 3,
+          "date" : "Dec 13, 2026",
           "detail" : [
-            "Portugal won their first U-17 World Game."
+            "Italy won their first U-17 World Game. Landi scored after 72 seconds, Tunkara equalised from the penalty spot, and Perillo (40th minute) and Casagrande (88th) sealed it."
           ],
-          "home" : "Portugal",
+          "home" : "Spain",
           "homeScore" : 1,
           "resultLabel" : "FT",
           "special" : true,
           "stage" : "Final",
           "status" : "finished",
-          "tournament" : "Football U-17 World Game 2025",
-          "venue" : "Qatar"
+          "tournament" : "Football U-17 World Game 2026",
+          "venue" : "Ahmad bin Ali Stadium, Doha"
+        },
+        {
+          "away" : "France",
+          "awayScore" : 0,
+          "date" : "Dec 13, 2026",
+          "detail" : [
+            "Senegal took third place with a goal from Sega Mbodji, their best finish at the tournament."
+          ],
+          "home" : "Senegal",
+          "homeScore" : 1,
+          "resultLabel" : "FT",
+          "special" : false,
+          "stage" : "Third-place match",
+          "status" : "finished",
+          "tournament" : "Football U-17 World Game 2026",
+          "venue" : "Aspire Zone, Al Rayyan"
         }
       ],
       "tabLabel" : "U17 Boys"
@@ -2547,7 +2362,7 @@
       "stadiums" : 1
     }
   ],
-  "lastUpdated" : "14 December 2026",
+  "lastUpdated" : "15 December 2026",
   "mens" : {
     "bannerDates" : "8 Jun – 21 Jul 2030",
     "bannerTitle" : "World Game 2030",
