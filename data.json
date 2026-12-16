@@ -1032,7 +1032,7 @@
       "latestHeadline" : "Morocco are the reigning champions after winning in 2025.",
       "name" : "Football U-20 World Game",
       "next" : {
-        "dates" : "17 Sep – 9 Oct 2027",
+        "dates" : "17 Sep – 10 Oct 2027",
         "hosts" : "Azerbaijan and Uzbekistan",
         "keyDates" : [
           {
@@ -1044,12 +1044,12 @@
             "value" : "Tournament starts"
           },
           {
-            "label" : "9 Oct 2027",
+            "label" : "10 Oct 2027",
             "value" : "Final"
           }
         ],
         "notes" : [
-          "This will be the 25th edition. Stadiums haven't been confirmed here."
+          "This will be the 25th edition. Stadiums haven't been confirmed here. In December 2026, football's governing body moved the final back one day, to 10 October 2027, for player welfare."
         ],
         "qualified" : [
           "Azerbaijan (host)",
@@ -1878,7 +1878,7 @@
         "Spain",
         "Portugal"
       ],
-      "qualifyingStatus" : "Qualifying hasn't started. UEFA announced format changes in 2026 and full details are expected in late 2026 or early 2027.",
+      "qualifyingStatus" : "16 direct places for 2030, including hosts Spain and Portugal, plus 1 play-off place. Qualifying hasn't started. UEFA announced format changes in 2026 and full details are expected in late 2026 or early 2027.",
       "region" : "Europe",
       "slots2026" : 16
     },
@@ -1893,7 +1893,7 @@
         "Uruguay",
         "Paraguay"
       ],
-      "qualifyingStatus" : "Qualifying hasn't started. Reports point to a start in the March 2027 international window; CONMEBOL hasn't confirmed this.",
+      "qualifyingStatus" : "6 direct places for 2030, including hosts Argentina, Paraguay and Uruguay, plus 2 play-off places. Qualifying hasn't started. Reports point to a start in the March 2027 international window; CONMEBOL hasn't confirmed this.",
       "region" : "South America",
       "slots2026" : 6
     },
@@ -1906,7 +1906,7 @@
       "qualifiedTeams" : [
         "Morocco"
       ],
-      "qualifyingStatus" : "Qualifying hasn't started. No official calendar has been published.",
+      "qualifyingStatus" : "9 direct places for 2030, including host Morocco, plus 2 play-off places. Qualifying hasn't started. No official calendar has been published.",
       "region" : "Africa",
       "slots2026" : 9
     },
@@ -1919,7 +1919,7 @@
       "qualifiedTeams" : [
 
       ],
-      "qualifyingStatus" : "Qualifying hasn't started. The AFC is reported to be setting its format after the 2027 Asian Cup in Saudi Arabia.",
+      "qualifyingStatus" : "8 direct places for 2030, plus 1 play-off place. Qualifying hasn't started. The AFC is reported to be setting its format after the 2027 Asian Cup in Saudi Arabia.",
       "region" : "Asia",
       "slots2026" : 8
     },
@@ -1932,7 +1932,7 @@
       "qualifiedTeams" : [
 
       ],
-      "qualifyingStatus" : "Format announced in February 2026. Qualifying is expected to begin in September or October 2027.",
+      "qualifyingStatus" : "6 direct places for 2030, plus 1 play-off place. Format announced in February 2026. Qualifying is expected to begin in September or October 2027.",
       "region" : "N. & C. America",
       "slots2026" : 6
     },
@@ -1945,7 +1945,7 @@
       "qualifiedTeams" : [
 
       ],
-      "qualifyingStatus" : "Qualifying hasn't started. Dates and format haven't been published.",
+      "qualifyingStatus" : "1 direct place for 2030, plus 1 play-off place. Qualifying hasn't started. Dates and format haven't been published.",
       "region" : "Oceania",
       "slots2026" : 1
     }
@@ -2370,7 +2370,7 @@
       "stadiums" : 1
     }
   ],
-  "lastUpdated" : "16 December 2026",
+  "lastUpdated" : "17 December 2026",
   "mens" : {
     "bannerDates" : "8 Jun – 21 Jul 2030",
     "bannerTitle" : "World Game 2030",
@@ -2378,7 +2378,7 @@
     "centenaryTitle" : "A Century of Global Football",
     "championName" : "Spain",
     "championText" : "Beat Argentina 1–0 after extra time in the Football World Game 2026 final on 19 July 2026. Third place: England. Fourth place: France.",
-    "confederationsIntro" : "Each confederation runs its own qualifying competition. Football's governing body hasn't published the 2030 slot allocation, so the slot counts shown are from the 2026 World Game.",
+    "confederationsIntro" : "Each confederation runs its own qualifying competition. On 16 December 2026, football's governing body confirmed the 2030 slot allocation. The direct slot counts shown are the same as in 2026, and each host nation counts toward its own confederation's slots.",
     "heroText" : "An independent guide to the 2030 World Game, spanning six host nations, three continents and every qualification pathway.",
     "historyAppearancesFootnote" : "Ranking method: the number of World Game finals tournaments a nation has played in, from 1930 to 2026 (23 tournaments). Nations with the same total share a rank. Following football's governing body, predecessor teams count toward today's nation: Germany includes West Germany, Serbia includes Yugoslavia, Russia includes the Soviet Union, and the Czech Republic includes Czechoslovakia. East Germany and Slovakia are listed separately.",
     "historyPodiumFootnote" : "Ranking method: titles first, then runner-up finishes, then third places. Nations with identical records share a rank. Germany includes West Germany. Czechoslovakia is listed separately from the Czech Republic and Slovakia. Records run from 1930 to the 2026 final.",
@@ -2396,24 +2396,25 @@
       },
       {
         "label" : "2030 format",
-        "value" : "To be confirmed"
+        "value" : "8 teams, 2 places"
       }
     ],
-    "playoffHeadline" : "2 places in 2026",
+    "playoffHeadline" : "2 places in 2030",
     "playoffParagraphs" : [
-      "In 2026, six teams from outside UEFA and CONMEBOL played off for the final two places. Football's governing body hasn't confirmed whether the same system applies in 2030."
+      "In 2030, eight teams play off for the final two places: two each from CONMEBOL and CAF, and one each from UEFA, AFC, CONCACAF and OFC. It is a centralised tournament in the March 2030 international window, at venues to be decided.",
+      "Teams are seeded by the official Men's Ranking into two pathways, each with two single-match semi-finals and a final. The two pathway winners qualify. No pathway can contain more than one team from the same confederation."
     ],
-    "playoffSub" : "2030 format to be confirmed",
+    "playoffSub" : "8 teams, March 2030",
     "playoffTitle" : "Inter-confederation play-off",
-    "progressNote" : "Qualifying for the other places hasn't started in any confederation as of November 2026.",
+    "progressNote" : "The slot allocation was confirmed on 16 December 2026. Qualifying for the other places hasn't started in any confederation as of December 2026.",
     "rankingExplainer" : "Rank is each nation's position in the official Men's Ranking (18 November 2026 release). Football's governing body orders teams by ranking points earned from recent match results, weighted by match importance, opponent strength and confederation. It is separate from the History tab, which orders nations by World Game podium finishes. Spain ranks first as 2026 World Game champions, ahead of runner-up Argentina.",
-    "slotsNote" : "Football's governing body hasn't published the 2030 slot allocation. The 2026 split (16 UEFA, 9 CAF, 8 AFC, 6 CONMEBOL, 6 CONCACAF, 1 OFC and 2 through an inter-confederation play-off) is the expected starting point. The six host places are reported to be deducted from their confederations' quotas.",
+    "slotsNote" : "Football's governing body confirmed the 2030 slot allocation on 16 December 2026: 16 UEFA (including Spain and Portugal), 9 CAF (including Morocco), 8 AFC, 6 CONMEBOL (including Argentina, Paraguay and Uruguay), 6 CONCACAF and 1 OFC, for 46 direct places. The last 2 places go through an eight-team inter-confederation play-off.",
     "statTiles" : [
       {
         "facts" : [
           {
-            "label" : "Planned format",
-            "value" : "48 teams"
+            "label" : "Format",
+            "value" : "48 teams (confirmed)"
           },
           {
             "label" : "Qualified so far",
@@ -2422,9 +2423,9 @@
         ],
         "label" : "Teams",
         "paragraphs" : [
-          "The tournament is planned for 48 teams, as in 2026. CONMEBOL proposed a one-off 64-team tournament. In November 2026, The Times reported that the president of football's governing body had told the six confederation presidents he would not pursue the expansion, but no formal announcement has been made, so the final number is still to be confirmed."
+          "The tournament will have 48 teams, as in 2026. On 16 December 2026, the council of football's governing body, meeting in Doha, confirmed the slot allocation for a 48-team tournament, ending CONMEBOL's proposal for a one-off 64-team edition."
         ],
-        "sub" : "planned, to be confirmed",
+        "sub" : "confirmed December 2026",
         "subtitle" : "Football World Game 2030",
         "title" : "Teams",
         "value" : "48"
@@ -2473,21 +2474,21 @@
             "value" : "104"
           },
           {
-            "label" : "Matches with 64 teams",
-            "value" : "128"
+            "label" : "64-team proposal",
+            "value" : "Not adopted"
           }
         ],
         "label" : "Matches",
         "paragraphs" : [
-          "The match count depends on the final team count. The full match-by-match schedule will be published after the draw."
+          "With 48 teams confirmed, the tournament is expected to have 104 matches, as in 2026. The full match-by-match schedule will be published after the draw."
         ],
-        "sub" : "if 48 teams are confirmed",
+        "sub" : "with 48 teams",
         "subtitle" : "Football World Game 2030 · 8 Jun – 21 Jul 2030",
         "title" : "Matches",
         "value" : "104"
       }
     ],
-    "statusAsOf" : "November 2026",
+    "statusAsOf" : "December 2026",
     "teamsListNote" : "Football top 30 shown",
     "teamsNote" : "Only the six host nations have qualified for 2030, so groups and pots will be set after the draw.",
     "totalTournaments" : 23,
