@@ -1763,7 +1763,7 @@
    "members" : 47,
    "name" : "AFC",
    "qualifiedTeams" : [],
-   "qualifyingStatus" : "8 direct places for 2030, plus 1 play-off place. Qualifying hasn't started. The AFC is reported to be setting its format after the 2027 Asian Cup in Saudi Arabia.",
+   "qualifyingStatus" : "8 direct places for 2030, plus 1 play-off place. Qualifying hasn't started. The AFC's calendar (as of 24 December 2026) lists the first-round draw on 11 February 2027, first-round matches on 25 and 30 March 2027, the second-round draw on 11 May 2027 and second-round matches from 30 September 2027. Reports say the 20 lowest-ranked teams play two-legged first-round ties, then 36 teams play in nine groups of four. The AFC hasn't published the full format, so the later rounds are to be confirmed.",
    "region" : "Asia",
    "slots2026" : 8
   },
@@ -2156,7 +2156,7 @@
    "stadiums" : 1
   }
  ],
- "lastUpdated" : "2 January 2027",
+ "lastUpdated" : "3 January 2027",
  "mens" : {
   "bannerDates" : "8 Jun – 21 Jul 2030",
   "bannerTitle" : "World Game 2030",
